@@ -3,6 +3,7 @@
 > 图形化 Windows Prefetch 文件分析工具，一键扫描并解析 `.pf` 文件，提取程序执行记录与加载的文件路径。
 
 ---
+<img width="1435" height="933" alt="image" src="https://github.com/user-attachments/assets/03d015fc-4870-4ea5-949e-0246a80efe94" />
 
 ## 下载
 
